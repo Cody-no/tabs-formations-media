@@ -13,3 +13,4 @@
 - [Sarissas forming up](gifs/Sarissas-forming-up.gif)
 - [Archer swapping to a sword](gifs/Archers-swapping-to-sword.gif)
 - [Samurai jump reproduction with Formation Mod 2.0.72 and Cinematic Gore](gifs/Samurai-launch-repro.gif)
+- [Archer launched during melee with Samurai](gifs/Archer-launch-near-Samurai.gif)
