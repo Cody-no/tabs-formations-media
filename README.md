@@ -14,3 +14,5 @@
 - [Archer swapping to a sword](gifs/Archers-swapping-to-sword.gif)
 - [Samurai jump reproduction with Formation Mod 2.0.72 and Cinematic Gore](gifs/Samurai-launch-repro.gif)
 - [Archer launched during melee with Samurai](gifs/Archer-launch-near-Samurai.gif)
+- [Samurai launched while blocking a volley, side view](gifs/Samurai-launch-wide.gif)
+- [Two Archers launched in the same battle, side view](gifs/Archers-launch-wide.gif)
