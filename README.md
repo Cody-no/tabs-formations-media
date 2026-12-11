@@ -1,5 +1,6 @@
 # TABS Formations Mod gameplay clips
 
+- [Legacy Pike formations matching pace, 2.0.65 and 2.0.66](gifs/Legacy-Pike-matched-pace.gif)
 - [Legacy Pike rear ranks, 2.0.64 and 2.0.65](gifs/Legacy-Pike-rear-ranks-before-after.gif)
 - [Legacy Pikes, 2.0.63 and 2.0.64](gifs/Legacy-Pikes-before-after.gif)
 - [Testudo under archer fire](gifs/Testudo-under-archer-fire.gif)
