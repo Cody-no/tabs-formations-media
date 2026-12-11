@@ -1,5 +1,6 @@
 # TABS Formations Mod gameplay clips
 
+- [Generic Formations on vs. off, 2.0.71](gifs/Generic-Formations-On-vs-Off.gif)
 - [Roman Testudo refilling on the march, 2.0.70](gifs/Roman-Testudo-2.0.70.gif)
 - [Roman Testudo closing ranks under fire, 2.0.69](gifs/Roman-Testudo-2.0.69.gif)
 - [Roman Testudo under archer fire, 2.0.68](gifs/Roman-Testudo.gif)
