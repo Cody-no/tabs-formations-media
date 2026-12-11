@@ -1,5 +1,6 @@
 # TABS Formations Mod gameplay clips
 
+- [Roman Testudo refilling on the march, 2.0.70](gifs/Roman-Testudo-2.0.70.gif)
 - [Roman Testudo closing ranks under fire, 2.0.69](gifs/Roman-Testudo-2.0.69.gif)
 - [Roman Testudo under archer fire, 2.0.68](gifs/Roman-Testudo.gif)
 - [Rear Legacy Pikes facing forward, 2.0.66 and 2.0.67](gifs/Legacy-Pike-forward-facing.gif)
