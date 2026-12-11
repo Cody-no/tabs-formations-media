@@ -16,3 +16,4 @@
 - [Archer launched during melee with Samurai](gifs/Archer-launch-near-Samurai.gif)
 - [Samurai launched while blocking a volley, side view](gifs/Samurai-launch-wide.gif)
 - [Two Archers launched in the same battle, side view](gifs/Archers-launch-wide.gif)
+- [Samurai and Archer launch fix, 2.0.73 on the left and 2.0.74 on the right](gifs/Samurai-archer-launch-before-after.gif)
