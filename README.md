@@ -1,5 +1,6 @@
 # TABS Formations Mod gameplay clips
 
+- [Roman Testudo under archer fire, 2.0.68](gifs/Roman-Testudo.gif)
 - [Rear Legacy Pikes facing forward, 2.0.66 and 2.0.67](gifs/Legacy-Pike-forward-facing.gif)
 - [Legacy Pike formations matching pace, 2.0.65 and 2.0.66](gifs/Legacy-Pike-matched-pace.gif)
 - [Legacy Pikes at first contact, 2.0.66](gifs/Legacy-Pike-first-contact.gif)
