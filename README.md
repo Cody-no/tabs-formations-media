@@ -1,5 +1,6 @@
 # TABS Formations Mod gameplay clips
 
+- [Formation outlines and hold-G placement, 2.0.75 vs. 2.0.76 (MP4)](videos/Formation-lines-2.0.75-vs-2.0.76.mp4). Both builds show the same scripted drag in Sandbox followed by a 24-unit Squire formation on the march.
 - [Eight archer types in formation and Artemis firing independently, 2.0.75](gifs/All-archer-volleys.gif) · [Both test battles (MP4)](videos/Archer-volleys-2.0.75.mp4). The tests use extra health and a 0.8-second volley interval to show the switch to swords.
 - [Generic Formations on vs. off, 2.0.71](gifs/Generic-Formations-On-vs-Off.gif)
 - [Roman Testudo refilling on the march, 2.0.70](gifs/Roman-Testudo-2.0.70.gif)
