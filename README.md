@@ -1,5 +1,9 @@
 # TABS Formations Mod gameplay clips
 
+**Musketeers before and after fire by rank** · [GIF](gifs/Musketeer-rank-volley-2.0.76-vs-2.0.80.gif) · [MP4](videos/Musketeer-rank-volley-2.0.76-vs-2.0.80.mp4)
+
+Both Sandbox battles start with three rows of eight at 25 metres. On top, all 24 fire together in 2.0.76. Below, each row fires and kneels in turn in 2.0.80.
+
 **Rank refill in 2.0.80** · 2.0.79 on top, 2.0.80 below. Each Sandbox test removes the two center soldiers in the front rank of each group.
 
 - [Ancient Shields (GIF)](gifs/Ancient-shield-refill-2.0.80.gif) · [MP4](videos/Ancient-shield-refill-2.0.80.mp4). At half speed, the wall fills gaps first while braced and then on the march.
