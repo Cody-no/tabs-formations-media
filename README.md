@@ -1,5 +1,9 @@
 # TABS Formations Mod gameplay clips
 
+**Following the trail and tracking movement in 2.0.83** · [GIF](gifs/Marine-trail-2.0.83.gif) · [Full MP4](videos/Marine-trail-2.0.83.mp4)
+
+Four custom Marines pass three barricades in Sandbox. About four seconds into the GIF, the second Marine trips and the leader waits for the squad to close up. Watch the leader turn as the blue unit crosses the screen and returns. The test scripts the blue unit's movement and disables normal damage. The mod controls all four Marines.
+
 **Single-file movement between cover in 2.0.82** · [GIF](gifs/Modern-cover-2.0.82.gif) · [Full MP4](videos/Modern-cover-2.0.82.mp4)
 
 Four custom Marines move between three solid barricades in Sandbox. The mod chooses the route. The opposing unit is stationary and normal damage is disabled. The full clip shows the squad regrouping and resuming fire. [Single-file preview](images/Modern-single-file-D.png) · [Previous layout options](images/Modern-squad-looks.png)
