@@ -1,5 +1,9 @@
 # TABS Formations Mod gameplay clips
 
+**Custom Sarissa phalanxes in 2.0.86** · [Gondor Phalanx](gifs/Sarissa-gondor-2.0.86.gif) · [Spear orcs](gifs/Sarissa-spear-orc-2.0.86.gif) · [Front rank refill](gifs/Sarissa-refill-2.0.86.gif)
+
+Each Sandbox recording starts with 20 custom units and Generic Formations off. The Gondor units carry shields, while the orcs hold their spears with both hands. In the third clip, the test removes the center unit in the front row so you can see the next rank move up.
+
 **Testudo march in 2.0.84 and 2.0.85** - [GIF](gifs/Testudo-march-2.0.84-vs-2.0.85.gif) - [MP4](videos/Testudo-march-2.0.84-vs-2.0.85.mp4)
 
 The clips follow the same patch of ground at the same game time. Each side shows one of two 18-bearer groups. At eight seconds of battle time the test removes two bearers from the middle of each front rank. Watch how the rear ranks fill the openings as the line keeps moving.
