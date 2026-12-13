@@ -4,6 +4,8 @@
 
 Twelve custom Marines form three compact 1–2–1 groups. A scripted casualty around five seconds shows how nearby units fill the vacancy. This Sandbox check uses four stationary targets and disables ordinary damage.
 
+[Mixed custom units (MP4)](videos/Modern-mixed-2.0.81.mp4) shows two squads facing a single target ahead. Marines and MZ M-14s share the same automatic item. The four units on the left use a different item and keep their usual behavior.
+
 **Musketeers before and after fire by rank** · [GIF](gifs/Musketeer-rank-volley-2.0.76-vs-2.0.80.gif) · [MP4](videos/Musketeer-rank-volley-2.0.76-vs-2.0.80.mp4)
 
 Both Sandbox battles start with three rows of eight at 25 metres. On top, all 24 fire together in 2.0.76. Below, each row fires and kneels in turn in 2.0.80.
