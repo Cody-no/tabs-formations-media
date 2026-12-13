@@ -1,5 +1,9 @@
 # TABS Formations Mod gameplay clips
 
+**Testudo march in 2.0.84 and 2.0.85** - [GIF](gifs/Testudo-march-2.0.84-vs-2.0.85.gif) - [MP4](videos/Testudo-march-2.0.84-vs-2.0.85.mp4)
+
+The clips follow the same patch of ground at the same game time. Each side shows one of two 18-bearer groups. At eight seconds of battle time the test removes two bearers from the middle of each front rank. Watch how the rear ranks fill the openings as the line keeps moving.
+
 **Following the trail and tracking movement in 2.0.83** · [GIF](gifs/Marine-trail-2.0.83.gif) · [Full MP4](videos/Marine-trail-2.0.83.mp4)
 
 Four custom Marines pass three barricades in Sandbox. About four seconds into the GIF, the second Marine trips and the leader waits for the squad to close up. Watch the leader turn as the blue unit crosses the screen and returns. The test scripts the blue unit's movement and disables normal damage. The mod controls all four Marines.
