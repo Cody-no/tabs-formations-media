@@ -1,5 +1,9 @@
 # TABS Formations Mod gameplay clips
 
+**Single-file movement between cover in 2.0.82** · [GIF](gifs/Modern-cover-2.0.82.gif) · [Full MP4](videos/Modern-cover-2.0.82.mp4)
+
+Four custom Marines move between three solid barricades in Sandbox. The mod chooses the route. The opposing unit is stationary and normal damage is disabled. The full clip shows the squad regrouping and resuming fire. [Single-file preview](images/Modern-single-file-D.png) · [Previous layout options](images/Modern-squad-looks.png)
+
 **Modern squads in 2.0.81** · [GIF](gifs/Modern-diamonds-2.0.81.gif) · [MP4](videos/Modern-diamonds-2.0.81.mp4)
 
 Twelve custom Marines form three compact 1–2–1 groups. A scripted casualty around five seconds shows how nearby units fill the vacancy. This Sandbox check uses four stationary targets and disables ordinary damage.
