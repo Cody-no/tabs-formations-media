@@ -1,5 +1,10 @@
 # TABS Formations Mod gameplay clips
 
+**Rank refill in 2.0.80** · 2.0.79 on top, 2.0.80 below. Each Sandbox test removes the two center soldiers in the front rank of each group.
+
+- [Ancient Shields (GIF)](gifs/Ancient-shield-refill-2.0.80.gif) · [MP4](videos/Ancient-shield-refill-2.0.80.mp4). At half speed, the wall fills gaps first while braced and then on the march.
+- [Musketeers (GIF)](gifs/Musketeer-march-refill-2.0.80.gif) · [MP4](videos/Musketeer-march-refill-2.0.80.mp4). The ranks hold their places through two more volleys. When the nearest opponents disappear, the formation advances and the rear ranks walk forward to fill the gaps.
+
 **Musketeer GIFs** · [Grid refill before and after](gifs/Musketeer-grids-2.0.78-vs-2.0.79.gif) · [Formation volleys](gifs/Musketeer-formation-volley-2.0.79.gif) · [Adjacent formations firing by rank](gifs/Musketeer-adjacent-ranks-2.0.79.gif)
 
 - [Musketeer grid comparison, 2.0.78 vs. 2.0.79 (MP4)](videos/Musketeer-grids-2.0.78-vs-2.0.79.mp4). The top row shows 2.0.78 and the bottom row shows 2.0.79. Each column follows one group of 18 in the same Sandbox battle. Watch the front ranks refill around six seconds in.
