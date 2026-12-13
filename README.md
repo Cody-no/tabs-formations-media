@@ -1,5 +1,9 @@
 # TABS Formations Mod gameplay clips
 
+**Modern squads in 2.0.81** · [GIF](gifs/Modern-diamonds-2.0.81.gif) · [MP4](videos/Modern-diamonds-2.0.81.mp4)
+
+Twelve custom Marines form three compact 1–2–1 groups. A scripted casualty around five seconds shows how nearby units fill the vacancy. This Sandbox check uses four stationary targets and disables ordinary damage.
+
 **Musketeers before and after fire by rank** · [GIF](gifs/Musketeer-rank-volley-2.0.76-vs-2.0.80.gif) · [MP4](videos/Musketeer-rank-volley-2.0.76-vs-2.0.80.mp4)
 
 Both Sandbox battles start with three rows of eight at 25 metres. On top, all 24 fire together in 2.0.76. Below, each row fires and kneels in turn in 2.0.80.
